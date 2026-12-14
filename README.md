@@ -136,4 +136,4 @@ Release information comes from [MusicBrainz](https://musicbrainz.org). Please re
 
 ## Licence
 
-Add a licence file before publishing, for example [MIT](https://choosealicense.com/licenses/mit/), and name it here.
+MIT Licensed.
